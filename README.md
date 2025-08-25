@@ -73,16 +73,14 @@ The ESP32 is programmed using the Arduino IDE. The main features include:
 
 ## 📄 Project Report
 
-For a detailed explanation, refer to the full [Project Report (PDF)](report/Home_automation_using_esp32.pdf).
+For a detailed explanation, refer to the full [Project Report (PDF)](report/Home_Automation.pdf).
 
 ---
 
 ## 👨‍💻 Contributors
 
-- Ralf Paul Victor (22BEC1222)
 - Vinay (22BEC1247)
-- Mrinank Gaur (22BEC1258)
-- Manan Malik (22BEC1245)
+- Malik Amber (22BEC1428)
 
 Supervisor: **Dr. Ravi Prakash Dwivedi**, Associate Professor, VIT Chennai
 
